@@ -1,0 +1,9 @@
+{
+  "name": "ecogestion-academy",
+  "version": "1.0.0",
+  "private": true,
+  "description": "EcoGestion Academy static site with a Node.js backend.",
+  "scripts": {
+    "start": "node backend/server.js"
+  }
+}

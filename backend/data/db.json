@@ -1,0 +1,35 @@
+{
+  "users": [
+    {
+      "id": "admin-user",
+      "name": "Administrateur",
+      "email": "admin@ecogestion.tn",
+      "passwordHash": "1db037e5b6d012b815b4e74608c19e68:f0167b17a54b2c25e4ec07acb35612d3ba054cafbb81c0faa50aec7efc983fa9c75881d097864aa09c665ef7607ec21f1d55d4b8065a55ca38510b8b496edcc6",
+      "role": "admin",
+      "premium": true,
+      "createdAt": "2026-06-08T06:19:50.250Z"
+    }
+  ],
+  "sessions": [
+    {
+      "token": "e49972c3f4e7ce004498760a14550565d6372c1ab98ea975002dc2f3eaedde29",
+      "userId": "admin-user",
+      "expiresAt": 1781504547651
+    },
+    {
+      "token": "d1bdabed1617f6e0d98d9f7287c699a0137f760169b5848fb996d263743b6833",
+      "userId": "admin-user",
+      "expiresAt": 1781506166050
+    },
+    {
+      "token": "f1a5cb0dc35703939de100f5fe17f9d8162459aaa7f704cd6a86b0f33788adad",
+      "userId": "admin-user",
+      "expiresAt": 1781506551790
+    }
+  ],
+  "requests": [],
+  "documents": [],
+  "passwordResets": [],
+  "chats": [],
+  "securityAlerts": []
+}
